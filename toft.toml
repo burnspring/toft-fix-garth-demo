@@ -1,0 +1,6 @@
+[app]
+slug = "fix-garth-demo"
+
+[jobs.report]
+command = "python -m jobs.report"
+timeout = "5m"
